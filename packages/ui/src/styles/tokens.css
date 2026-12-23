@@ -10,18 +10,18 @@
   --text-secondary: 71 85 105;
   --text-muted: 100 116 139;
 
-  --primary: 37 99 235;
+  --primary: 29 78 216;
   --primary-hover: 29 78 216;
   --primary-foreground: 255 255 255;
 
-  --danger: 220 38 38;
+  --danger: 185 28 28;
   --danger-hover: 185 28 28;
   --danger-foreground: 255 255 255;
 
-  --success: 22 163 74;
-  --warning: 217 119 6;
-  --info: 2 132 199;
-  --purple: 124 58 237;
+  --success: 21 128 61;
+  --warning: 146 64 14;
+  --info: 3 105 161;
+  --purple: 109 40 217;
 
   --ring: 59 130 246;
   --radius-sm: 0.375rem;

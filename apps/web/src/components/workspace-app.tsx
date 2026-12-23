@@ -278,10 +278,7 @@ export function WorkspaceApp({
         ) : null}
       </div>
 
-      <nav
-        aria-label={isMobile ? "Mobile workspace views" : "Workspace views"}
-        className="flex flex-col gap-1"
-      >
+      <nav aria-label={isMobile ? "Mobile app views" : "App views"} className="flex flex-col gap-1">
         <p className="mb-1 px-2 text-[11px] font-semibold uppercase tracking-wider text-[rgb(var(--text-muted))]">
           Views
         </p>
